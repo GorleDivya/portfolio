@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divya G | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --surface: #151922;
+      --border: #2a3142;
+      --text: #e6e9f0;
+      --muted: #8b92a8;
+      --accent: #00c2a8;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'DM Sans', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
+    h1 { font-size: 2rem; font-weight: 700; margin: 0 0 0.5rem 0; letter-spacing: -0.02em; }
+    .tagline { font-size: 1.1rem; color: var(--muted); margin: 0 0 2rem 0; }
+    section { margin-bottom: 2.5rem; }
+    section h2 { font-size: 1rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 1rem 0; }
+    .about { color: var(--muted); font-size: 1rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; }
+    .links a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; font-size: 0.9rem; }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    ul { margin: 0; padding-left: 1.25rem; color: var(--muted); }
+    .job, .edu, .project { margin-bottom: 1.25rem; }
+    .job h3, .edu h3, .project h3 { font-size: 1rem; font-weight: 600; margin: 0 0 0.25rem 0; color: var(--text); }
+    .job .meta, .edu .meta, .project .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.35rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skills span { padding: 0.35rem 0.75rem; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; font-size: 0.85rem; color: var(--text); }
+    .project a { color: var(--accent); text-decoration: none; }
+    .project a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 id="name">Your Name</h1>
+      <p class="tagline" id="tagline">Your role or short tagline</p>
+      <div class="links" id="links"></div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p class="about" id="about">Paste your resume summary or about section here.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div id="experience"></div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div id="education"></div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div id="projects"></div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p class="about" id="contact">Your email or contact preference.</p>
+    </section>
+  </div>
+
+  <!-- ========== EDIT YOUR CONTENT BELOW ========== -->
+  <script>
+    const PORTFOLIO = {
+      name: 'Divya G',
+      tagline: 'Associate Software Engineer | Python, ASP.NET Core & React.js',
+      about: 'Dynamic Associate Software Engineer with 2 years of experience in developing robust backend functionalities using Python and ASP.NET Core. Skilled in building and integrating RESTful APIs, SQL query optimization, and implementing frontend components with React.js. Successfully reduced manual effort through Python automation scripts and improved application performance by addressing backend bottlenecks. Eager to contribute unique skills in a challenging role to enhance operational efficiency and innovation.',
+      email: 'gorledivya44@gmail.com',
+      githubUrl: 'https://github.com/GorleDivya',
+      linkedInUrl: 'https://www.linkedin.com/in/divya-gorle-32b5b1197/', // optional: 'https://linkedin.com/in/yourprofile',
+      resumePdfUrl: '', // optional: link to your PDF resume
+      experience: [
+        { role: 'Associate Software Engineer', company: 'Tekion India Pvt Ltd', period: '05/2024 – 10/2025', points: [
+            'Engineered backend functionalities using Python, implementing business logic and ensuring data validation.',
+            'Developed and maintained RESTful APIs for seamless system integration and efficient data exchange.',
+            'Contributed to backend API development using ASP.NET Core. Executed CRUD operations utilizing C# and Entity Framework.',
+            'Refined existing backend modules and addressed bugs. Crafted SQL queries for data retrieval and validation processes.',
+            'Optimized SQL queries for data processing and performance enhancement.',
+            'Created basic UI components using React.js and integrated them with backend APIs. Managed form validation and handled API response operations. Resolved UI bugs and enhanced application responsiveness.',
+            'Diagnosed and debugged backend issues through comprehensive analysis of application logs and tracing code-level defects.',
+            'Automated processes by creating Python scripts for data validation and monitoring tasks, significantly reducing manual efforts.',
+            'Applied OOP concepts to construct modular and maintainable code. Engaged with JSON/XML data to facilitate API communication and system integration.',
+            'Conducted unit testing and integration testing to ensure overall application stability. Aided in application deployments and validated backend functionality post-release.',
+            'Operated in Linux/Unix environments for log monitoring and process validation. Utilized Git for version control and actively collaborated in Agile/Scrum teams.',
+            'Enhanced application performance by identifying and rectifying backend bottlenecks.',
+          ] },
+        { role: 'Associate Software Engineer (Intern)', company: 'Tekion India Pvt Ltd, Chennai', period: '01/2023 – 07/2023', points: [
+            'Contributed to the development of Python-based modules and backend features. Authored Python scripts for task automation and data validation.',
+            'Executed SQL queries for data extraction and testing purposes. Assisted in diagnosing backend issues through thorough log analysis.',
+            'Supported API integration and testing efforts. Contributed to backend feature development using C# and ASP.NET Core, implementing fundamental CRUD operations.',
+            'Engaged with SQL Server and Entity Framework to facilitate database interactions and API testing.',
+            'Developed and integrated basic UI components using React.js with backend APIs.',
+          ] },
+      ],
+      education: [
+        { degree: 'B.Tech', school: "VIGNAN'S Institute Of Engineering For Women, Visakhapatnam", year: '08/2019 – 05/2023' },
+      ],
+      skills: ['SQL', 'React.js', 'HTML5', 'CSS3', 'Bootstrap', 'ASP.NET Core', 'RESTful APIs', 'Python', 'Flask', 'Django', 'RESTful API Development', 'API Integration & Testing', 'Postman', 'User Acceptance Testing (UAT)', 'Testing and Debugging', 'Query Optimization', 'Joins', 'Indexing', 'Requests', 'Pandas', 'Windows and Linux', 'Tomcat', 'WebLogic', 'Agile / Scrum', 'Java Spring', 'RDBMS', 'Jenkins', 'Git'],
+      projects: [
+        { name: 'Python-Log-Monitoring-Project', description: 'Python-based log monitoring and analytics tool.', url: 'https://github.com/GorleDivya/Python-Log-Monitoring-Project', tech: 'Python' },
+        { name: 'LLM-powered-email-extraction', description: 'LLM-powered email extraction system for freight forwarding pricing enquiries.', url: 'https://github.com/GorleDivya/LLM-powered-email-extraction', tech: 'Python' },
+        { name: 'lila-black-player-match-explorer', description: 'Lila black player match explorer.', url: 'https://github.com/GorleDivya/lila-black-player-match-explorer', tech: 'Python' },
+      ],
+      contact: 'Reach me at gorledivya44@gmail.com or 8688370842. Based in Bengaluru, India.',
+    };
+    // ========== STOP EDITING ==========
+
+    document.getElementById('name').textContent = PORTFOLIO.name;
+    document.getElementById('tagline').textContent = PORTFOLIO.tagline;
+    document.getElementById('about').textContent = PORTFOLIO.about;
+    document.getElementById('contact').textContent = PORTFOLIO.contact;
+
+    const linksEl = document.getElementById('links');
+    if (PORTFOLIO.githubUrl) linksEl.innerHTML += `<a href="${PORTFOLIO.githubUrl}" target="_blank" rel="noopener">GitHub</a>`;
+    if (PORTFOLIO.linkedInUrl) linksEl.innerHTML += `<a href="${PORTFOLIO.linkedInUrl}" target="_blank" rel="noopener">LinkedIn</a>`;
+    if (PORTFOLIO.email) linksEl.innerHTML += `<a href="mailto:${PORTFOLIO.email}">Email</a>`;
+    if (PORTFOLIO.resumePdfUrl) linksEl.innerHTML += `<a href="${PORTFOLIO.resumePdfUrl}" target="_blank" rel="noopener">Resume (PDF)</a>`;
+
+    const expEl = document.getElementById('experience');
+    PORTFOLIO.experience.forEach((j) => {
+      expEl.innerHTML += `<div class="job"><h3>${j.role} · ${j.company}</h3><div class="meta">${j.period}</div><ul>${(j.points || []).map((p) => `<li>${p}</li>`).join('')}</ul></div>`;
+    });
+
+    const eduEl = document.getElementById('education');
+    PORTFOLIO.education.forEach((e) => {
+      eduEl.innerHTML += `<div class="edu"><h3>${e.degree}</h3><div class="meta">${e.school}${e.year ? ' · ' + e.year : ''}</div></div>`;
+    });
+
+    const skillsEl = document.getElementById('skills');
+    PORTFOLIO.skills.forEach((s) => {
+      skillsEl.innerHTML += `<span>${s}</span>`;
+    });
+
+    const projEl = document.getElementById('projects');
+    PORTFOLIO.projects.forEach((p) => {
+      const link = p.url ? `<a href="${p.url}" target="_blank" rel="noopener">${p.name}</a>` : p.name;
+      projEl.innerHTML += `<div class="project"><h3>${link}</h3>${p.description ? `<p class="about">${p.description}</p>` : ''}${p.tech ? `<div class="meta">${p.tech}</div>` : ''}</div>`;
+    });
+  </script>
+</body>
+</html>
