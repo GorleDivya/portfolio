@@ -46,7 +46,7 @@ git push -u origin main
 - Under **Source**, choose **Deploy from a branch**.
 - Branch: **main**, folder: **/ (root)** → **Save**.
 - After a minute or two, your portfolio will be at:  
-  **https://gorledivya.github.io/portfolio/**
+  **https:file:///C:/Users/divya/Downloads/index.html#contact**
 
 ### 3. Add portfolio link to your GitHub profile
 
